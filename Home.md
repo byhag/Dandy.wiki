@@ -9,6 +9,7 @@ A dandelion is growing out of a crack in a concrete sidewalk. Dandy, one of the 
 
 **_TO BE DETERMINED_**  
 When Dandy finally reaches the green field, is that the end (likely of the level)? Or does he become a new dandelion and his seeds are then dispersed to continue the journey?  
+(Josh): I think it should be the end of a level. Levels should be of decent length and maybe show stats at the end? Having different levels will allow us to change up the art style between each level.
 
 Possible day/nighttime cycles with different enemies/obstacles?
 
@@ -23,6 +24,8 @@ Possible day/nighttime cycles with different enemies/obstacles?
     - *Possibly different types, but likely they'll simply vary in height*
 - Powerups
     - *TBD*
+    - *STAR POWER*
+
 
 ## Graphics needed
 
