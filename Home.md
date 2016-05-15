@@ -1,1 +1,53 @@
 Welcome to the Dandy wiki!
+
+## Story
+
+A dandelion is growing out of a crack in a concrete sidewalk. Dandy, one of the seeds (as indicated by the fact that he has a face), dreams of one day living out in the green fields, far from the concrete jungle that he now inhabits. Suddenly, a gust of wind blows, sweeping Dandy and his fellow seeds away and taking them high into the air. Now high in the sky, Dandy must ride the air current and gusts of wind in order to avoid various obstacles on his quest for a greener life.
+
+
+## Design 
+
+**_TO BE DETERMINED_**  
+When Dandy finally reaches the green field, is that the end (likely of the level)? Or does he become a new dandelion and his seeds are then dispersed to continue the journey?  
+
+Possible day/nighttime cycles with different enemies/obstacles?
+
+## Classes 
+- Dandy/Player
+- Gust
+    - Upward gust
+    - Downward gust
+- Bird
+    - *Different types of birds*
+- Building
+    - *Possibly different types, but likely they'll simply vary in height*
+- Powerups
+    - *TBD*
+
+## Graphics needed
+
+**Sprites**
+- Dandy 
+- Birds
+- Gusts
+- Powerups
+
+**Images**
+- Game background (must work as a scrolling background)
+    - Day/night?
+- Menu background
+
+## Sounds needed
+
+- Menu music
+- Game background music
+- Win music
+- Dandy dies
+    - Hit building
+    - Hit bird
+    - Hit ground
+- Powerup gained
+- Gust up/down
+- Bird sounds
+- City ambience
+- Pasture ambience
